@@ -15,7 +15,7 @@ PAGE = b"""<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hello</title>
-<style>body{display:grid;place-items:center;height:100vh;margin:0;font-family:system-ui,sans-serif;background:#3b0764;color:#f3e8ff}h1{font-size:3rem}</style>
+<style>body{display:grid;place-items:center;height:100vh;margin:0;font-family:system-ui,sans-serif;background:#6b21a8;color:#f3e8ff}h1{font-size:3rem}</style>
 </head>
 <body><h1>Hello, World!</h1></body>
 </html>
